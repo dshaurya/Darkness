@@ -1,0 +1,34 @@
+{
+  "guilds": {
+    "1415312768655167510": {
+      "welcome_channel": 1415660371255234632,
+      "log_channel": null,
+      "bridge_channel": null,
+      "bridge_name": null,
+      "minecraft_host": null,
+      "minecraft_type": null,
+      "owner_role": null,
+      "warnings": {}
+    },
+    "1481624989902835824": {
+      "welcome_channel": 1481624990624514123,
+      "log_channel": null,
+      "bridge_channel": 1482209526961799178,
+      "bridge_name": "gear gc",
+      "minecraft_host": null,
+      "minecraft_type": null,
+      "owner_role": null,
+      "warnings": {}
+    },
+    "1402232290637119593": {
+      "welcome_channel": null,
+      "log_channel": null,
+      "bridge_channel": 1479761946512457778,
+      "bridge_name": "gear gc",
+      "minecraft_host": "ArcFuse.aternos.me:47976",
+      "minecraft_type": "java",
+      "owner_role": 1418525733814276209,
+      "warnings": {}
+    }
+  }
+}

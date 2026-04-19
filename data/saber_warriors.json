@@ -1,0 +1,181 @@
+{
+  "players": {
+    "872719848575234078": {
+      "user_id": 872719848575234078,
+      "username": "epicgamer245",
+      "character": "Darth Revan",
+      "level": 100,
+      "experience": 1280,
+      "credits": 10000799,
+      "current_planet": "Dagobah",
+      "unlocked_characters": [
+        "Darth Revan",
+        "Luke Skywalker",
+        "Rey",
+        "Ahsoka Tano",
+        "Obi-Wan Kenobi",
+        "Anakin Skywalker",
+        "Yoda",
+        "Mace Windu",
+        "Darth Vader",
+        "Darth Maul",
+        "Count Dooku",
+        "Kylo Ren",
+        "Qui-Gon Jinn",
+        "Plo Koon"
+      ],
+      "abilities": [
+        "⚫ Force Storm",
+        "⚡ Force Lightning",
+        "🌌 Force Drain",
+        "⚔️ Lightsaber Mastery",
+        "🔮 Battle Meditation"
+      ],
+      "wins": 9999,
+      "losses": 0,
+      "quests_completed": 9999,
+      "active_quest": null,
+      "max_hp": 9999,
+      "current_hp": 9999,
+      "last_quest_time": 0,
+      "story_progress": {
+        "Darth Revan": {
+          "character": "Darth Revan",
+          "current_chapter": 3,
+          "completed_chapters": [
+            0,
+            1,
+            2
+          ],
+          "story_level": 1,
+          "story_complete": false
+        },
+        "Luke Skywalker": {
+          "character": "Luke Skywalker",
+          "current_chapter": 1,
+          "completed_chapters": [
+            0
+          ],
+          "story_level": 1,
+          "story_complete": false
+        }
+      }
+    },
+    "1340702031102349433": {
+      "user_id": 1340702031102349433,
+      "username": "just.a.chill.guy_09342",
+      "character": "Anakin Skywalker",
+      "level": 2,
+      "experience": 0,
+      "credits": 700,
+      "current_planet": "Tatooine",
+      "unlocked_characters": [
+        "Anakin Skywalker"
+      ],
+      "abilities": [
+        "⚡ Aggressive Assault",
+        "Force Choke"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "quests_completed": 1,
+      "active_quest": null,
+      "max_hp": 100,
+      "current_hp": 100,
+      "last_quest_time": 0,
+      "story_progress": {}
+    },
+    "1256185130217639978": {
+      "user_id": 1256185130217639978,
+      "username": "mt17x",
+      "character": "",
+      "level": 1,
+      "experience": 0,
+      "credits": 500,
+      "current_planet": "Tatooine",
+      "unlocked_characters": [],
+      "abilities": [],
+      "wins": 0,
+      "losses": 0,
+      "quests_completed": 0,
+      "active_quest": null,
+      "max_hp": 100,
+      "current_hp": 100,
+      "last_quest_time": 0,
+      "story_progress": {}
+    },
+    "998902135414587392": {
+      "user_id": 998902135414587392,
+      "username": "strikewithacrown",
+      "character": "Count Dooku",
+      "level": 6,
+      "experience": 850,
+      "credits": 880,
+      "current_planet": "Coruscant",
+      "unlocked_characters": [
+        "Anakin Skywalker",
+        "Count Dooku"
+      ],
+      "abilities": [
+        "⚔️ Makashi Form",
+        "Force Lightning"
+      ],
+      "wins": 1,
+      "losses": 2,
+      "quests_completed": 9,
+      "active_quest": null,
+      "max_hp": 125,
+      "current_hp": 125,
+      "last_quest_time": 1776434691,
+      "story_progress": {}
+    },
+    "1444655949024460974": {
+      "user_id": 1444655949024460974,
+      "username": "shiftabackspace",
+      "character": "Anakin Skywalker",
+      "level": 2,
+      "experience": 50,
+      "credits": 600,
+      "current_planet": "Dagobah",
+      "unlocked_characters": [
+        "Anakin Skywalker"
+      ],
+      "abilities": [
+        "⚡ Aggressive Assault",
+        "Force Choke"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "quests_completed": 0,
+      "active_quest": null,
+      "max_hp": 110,
+      "current_hp": 110,
+      "last_quest_time": 1776433532,
+      "story_progress": {}
+    },
+    "1006162558987800597": {
+      "user_id": 1006162558987800597,
+      "username": "._.292929",
+      "character": "Obi-Wan Kenobi",
+      "level": 1,
+      "experience": 20,
+      "credits": 500,
+      "current_planet": "Tatooine",
+      "unlocked_characters": [
+        "Obi-Wan Kenobi"
+      ],
+      "abilities": [
+        "🛡️ Defensive Form",
+        "Force Persuasion"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "quests_completed": 0,
+      "active_quest": null,
+      "max_hp": 100,
+      "current_hp": 100,
+      "last_quest_time": 0,
+      "story_progress": {}
+    }
+  }
+}
